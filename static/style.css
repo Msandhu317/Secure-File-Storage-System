@@ -1,0 +1,10 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 40px;
+}
+form {
+  background: white;
+  padding: 20px;
+  width: 300px;
+}
